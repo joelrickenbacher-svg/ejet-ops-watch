@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "lastScan": "2026-11-29T23:13:21+01:00",
+  "lastScan": "2026-11-30T16:54:28+01:00",
   "note": "Keine Änderungen",
   "issues": [
     {
@@ -467,9 +467,9 @@
     }
   ],
   "lastRun": {
-    "at": "2026-11-29T23:13:21+01:00",
+    "at": "2026-11-30T16:54:28+01:00",
     "faa": 1,
-    "news": 2,
+    "news": 1,
     "candidates": 0,
     "mode": "–",
     "errors": []
