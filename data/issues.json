@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "lastScan": "2026-12-07T16:54:00+01:00",
-  "note": "Keine Änderungen",
+  "lastScan": "2026-12-08T05:32:52+01:00",
+  "note": "Keine Änderungen · KI",
   "issues": [
     {
       "id": "cf34-8e-fadec-idle-lock",
@@ -467,11 +467,11 @@
     }
   ],
   "lastRun": {
-    "at": "2026-12-07T16:54:00+01:00",
+    "at": "2026-12-08T05:32:52+01:00",
     "faa": 0,
-    "news": 0,
-    "candidates": 0,
-    "mode": "–",
+    "news": 1,
+    "candidates": 1,
+    "mode": "KI",
     "errors": []
   }
 }
