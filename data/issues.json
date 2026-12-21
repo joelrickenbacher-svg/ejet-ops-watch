@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "lastScan": "2026-12-21T13:07:37+01:00",
-  "note": "Keine Änderungen",
+  "lastScan": "2026-12-21T23:41:42+01:00",
+  "note": "1 neu, 0 aktualisiert · KI",
   "issues": [
     {
       "id": "cf34-8e-fadec-idle-lock",
@@ -464,14 +464,38 @@
         }
       ],
       "updated": "2026-11-03T13:08:46+01:00"
+    },
+    {
+      "id": "e175-mehrfacher-ausfall-kritischer-systeme-auf-reiseflughohe",
+      "title": "E175: Mehrfacher Ausfall kritischer Systeme auf Reiseflughöhe",
+      "summary": "Eine Embraer E175 von Alaska Airlines erlitt auf Reiseflughöhe (FL350) mehrfache kritische Systemausfälle und musste nach San Jose ausweichen (laut Simple Flying). Details zu den betroffenen Systemen und zur Ursache sind Gegenstand laufender Abklärungen.",
+      "impact": "Sicherheitslandung / Diversion nach San Jose nach Systemausfällen im Reiseflug.",
+      "models": "ERJ 170-200 (E175)",
+      "system": "Avionik / Flugsteuerung / Elektrik",
+      "ref": "Simple Flying (21.12.2026)",
+      "severity": "watch",
+      "status": "active",
+      "family": [
+        "E1"
+      ],
+      "date": "2026-12-21",
+      "operators": [],
+      "sources": [
+        {
+          "title": "Simple Flying – Alaska Airlines E175 Suffers Multiple Critical System Failures At 35,000 Feet Prompting San Jose Diversion",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTUxfdzdrd3VOTkp0ZDBfamtDeEVnNUhsZWtacjg0ZjdoSDVkOFR3MlBRNTdMOV9VR2lOcEtBX2Y4ekg1STNVVzdRODI1TXdQQzFwV1hYTkNpbzdDdnd5LXpPcldlMi1GY3pvSEZaWS1UU2t5ZmNQVmlWVlVPX1JWa1VrbWVZS2tzZHFWS00tQW5oVm5XSkdB?oc=5",
+          "date": "2026-12-21"
+        }
+      ],
+      "updated": "2026-12-21T23:41:42+01:00"
     }
   ],
   "lastRun": {
-    "at": "2026-12-21T13:07:37+01:00",
+    "at": "2026-12-21T23:41:42+01:00",
     "faa": 1,
-    "news": 4,
-    "candidates": 0,
-    "mode": "–",
+    "news": 7,
+    "candidates": 2,
+    "mode": "KI",
     "errors": []
   }
 }
